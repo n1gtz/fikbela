@@ -1,0 +1,74 @@
+[
+ {
+  "id": "p0",
+  "n": "Vestido Longo Azul Royal com Babado",
+  "c": "Vestidos",
+  "p": null,
+  "s": "",
+  "out": false,
+  "img": "fotos/vestido-azul.jpg"
+ },
+ {
+  "id": "p1",
+  "n": "Vestido Midi Poá com Faixa",
+  "c": "Vestidos",
+  "p": null,
+  "s": "",
+  "out": false,
+  "img": "fotos/vestido-poa.jpg"
+ },
+ {
+  "id": "p2",
+  "n": "Vestido Longo Verde com Detalhe Corselet",
+  "c": "Vestidos",
+  "p": null,
+  "s": "",
+  "out": false,
+  "img": "fotos/vestido-verde.jpg"
+ },
+ {
+  "id": "p3",
+  "n": "Conjunto Blusa Marrom e Short de Linho",
+  "c": "Conjuntos",
+  "p": null,
+  "s": "",
+  "out": false,
+  "img": "fotos/conjunto-marrom.jpg"
+ },
+ {
+  "id": "p4",
+  "n": "Bota Cano Curto Couro 6,5cm — Café",
+  "c": "Calçados",
+  "p": null,
+  "s": "",
+  "out": false,
+  "img": "fotos/bota-cafe.jpg"
+ },
+ {
+  "id": "p5",
+  "n": "Bota Cano Curto Couro 6,5cm — Preto",
+  "c": "Calçados",
+  "p": null,
+  "s": "",
+  "out": false,
+  "img": "fotos/bota-preta.jpg"
+ },
+ {
+  "id": "p6",
+  "n": "Birk Tiras com Fivela — Caramelo",
+  "c": "Calçados",
+  "p": null,
+  "s": "",
+  "out": false,
+  "img": "fotos/birk-caramelo.jpg"
+ },
+ {
+  "id": "p7",
+  "n": "Rasteira Dourada com Pedrarias",
+  "c": "Calçados",
+  "p": null,
+  "s": "",
+  "out": false,
+  "img": "fotos/rasteira-dourada.jpg"
+ }
+]
